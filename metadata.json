@@ -1,0 +1,6 @@
+{
+  "name": "SiteScore — Digital Marketing Audit Tool",
+  "description": "Enter any website URL to get a plain-English SEO, speed, content, technical, and AI-search readiness audit with prioritised fixes and a downloadable A4 PDF report.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
